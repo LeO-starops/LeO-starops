@@ -108,6 +108,12 @@ I'm **Al Amaan Nizamudeen**, a Computer Science Engineering graduate from Kollam
 <!-- ═══════════ ~/projects/* ═══════════ -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1500&pause=100000&color=00FF66&background=000C06&vCenter=true&width=435&height=35&lines=%3E+~%2Fprojects%2F*" alt="~/projects/*" />
 
+**🚀 BP-Recon (Bug Bounty Passive Reconnaissance Tool) | [GitHub Repo](https://github.com/LeO-starops/BP-Recon)**
+- Developed a cross-platform CLI tool in **Go** to automate passive reconnaissance, reducing manual data gathering time.
+- Engineered a filtering pipeline integrating `subfinder`, `dnsx`, `gau`, and `httpx` to eliminate dead subdomains, wildcard DNS false positives, and inactive URLs.
+- Implemented stateful diffing logic to track and highlight newly discovered assets across scans, streamlining attack surface mapping.
+- Packaged and distributed pre-compiled Linux/Windows binaries via GitHub Releases with built-in dependency checks.
+
 **🛡️ Network Defense & Traffic Inspection Lab (Wireshark & Nmap)**
 - Captured live packets in Wireshark to inspect TCP/IP, DNS, and HTTP traffic for cleartext credentials or protocol anomalies.
 - Used Nmap for internal asset discovery and service enumeration to verify firewall rules and port configurations.
